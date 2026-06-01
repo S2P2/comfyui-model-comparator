@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Generated comparator output
+comparison-runs/
+
+# Local ComfyUI checkout and model weights
+ComfyUI/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+
+# Local scratch
+.DS_Store
